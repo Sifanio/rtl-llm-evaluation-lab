@@ -1,0 +1,8 @@
+{
+  "name": "rtl-llm-evaluation-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node verify.mjs" },
+  "dependencies": { "@yowasp/yosys": "0.71.188-dev.1267" }
+}

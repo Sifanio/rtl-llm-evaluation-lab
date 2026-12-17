@@ -1,0 +1,62 @@
+{
+  "yosys": "0.71.188-dev.1267",
+  "total": 9,
+  "compiled": 6,
+  "passed": 3,
+  "results": [
+    {
+      "task": "satadd",
+      "variant": "reference",
+      "status": "pass",
+      "expected": "pass"
+    },
+    {
+      "task": "satadd",
+      "variant": "mutant",
+      "status": "counterexample",
+      "expected": "counterexample"
+    },
+    {
+      "task": "satadd",
+      "variant": "invalid",
+      "status": "compile_error",
+      "expected": "compile_error"
+    },
+    {
+      "task": "counter",
+      "variant": "reference",
+      "status": "pass",
+      "expected": "pass"
+    },
+    {
+      "task": "counter",
+      "variant": "mutant",
+      "status": "counterexample",
+      "expected": "counterexample"
+    },
+    {
+      "task": "counter",
+      "variant": "invalid",
+      "status": "compile_error",
+      "expected": "compile_error"
+    },
+    {
+      "task": "edge",
+      "variant": "reference",
+      "status": "pass",
+      "expected": "pass"
+    },
+    {
+      "task": "edge",
+      "variant": "mutant",
+      "status": "counterexample",
+      "expected": "counterexample"
+    },
+    {
+      "task": "edge",
+      "variant": "invalid",
+      "status": "compile_error",
+      "expected": "compile_error"
+    }
+  ]
+}
